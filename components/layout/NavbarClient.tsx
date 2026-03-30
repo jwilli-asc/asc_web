@@ -22,7 +22,7 @@ export default function NavbarClient({ items }: NavbarClientProps) {
         {/* Logo */}
         <Link href="/" className="flex items-center">
           <Image
-            src="/logos/ASC Master Color Horizontal.png"
+            src="/logos/ASC_Master_Color_Horizontal.png"
             alt="Austin STEM Center"
             width={200}
             height={48}
